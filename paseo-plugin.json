@@ -1,0 +1,17 @@
+{
+  "id": "tailscale-connect",
+  "name": "Tailscale Connect",
+  "description": "Reach Paseo from your phone over Tailscale, with one-button access, connection details, and a relay health check.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.16.1"
+  },
+  "build": [
+    [
+      "npm",
+      "ci",
+      "--include=dev",
+      "--ignore-scripts"
+    ]
+  ]
+}
